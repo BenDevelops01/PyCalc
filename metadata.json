@@ -1,0 +1,6 @@
+{
+  "name": "PyCalc Studio",
+  "description": "A Python 3 calculator featuring Simple and Scientific modes, live AST-safe evaluation, calculation history, and GitHub export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
